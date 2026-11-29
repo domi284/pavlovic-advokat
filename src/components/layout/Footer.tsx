@@ -6,6 +6,7 @@ import { typo } from "@/lib/typo";
 import { Container } from "@/components/ui/Container";
 import { FullLogo } from "@/components/ui/Logo";
 import { Rich } from "@/components/ui/Rich";
+import { site } from "@/lib/site";
 
 export function Footer() {
   return (
@@ -74,8 +75,20 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-chalk/15 pt-8 text-[13px] text-chalk/60">
+        {/* md:pb-12 – na desktope riadok nad plávajúcou ikonou asistentky (na mobile sa pri pätičke skrýva) */}
+        <div className="flex flex-col gap-2 border-t border-chalk/15 pt-8 text-[13px] text-chalk/60 md:flex-row md:items-baseline md:justify-between md:gap-6 md:pb-12">
           <p>{footer.copyright(new Date().getFullYear())}</p>
+          <p>
+            Web vytvoril{" "}
+            <a
+              href={site.creditUrl}
+              target="_blank"
+              rel="noopener"
+              className="underline-offset-4 hover:underline hover:decoration-chalk/40"
+            >
+              {site.creditName}
+            </a>
+          </p>
         </div>
       </Container>
     </footer>

@@ -41,6 +41,10 @@ export const site = {
   /** Obchodné meno presne podľa obchodného registra (bez LL.M.). */
   company: "Advokátska kancelária JUDr. Ladislav Pavlovič s. r. o.",
 
+  /** Kredit autora webu v spodnom riadku pätičky. */
+  creditName: "HBforge",
+  creditUrl: "https://www.hbforge.sk",
+
   address: {
     street: "Ivanská cesta 32B",
     postalCode: "821 04",
