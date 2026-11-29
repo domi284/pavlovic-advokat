@@ -64,13 +64,6 @@
     }
   }
 
-  /* Mobilná dolná lišta nesmie prekryť obsah */
-  @media (max-width: 767px) {
-    body {
-      padding-bottom: calc(var(--mobile-bar-h) + env(safe-area-inset-bottom));
-    }
-  }
-
   ::selection {
     background: var(--bordeaux);
     color: var(--chalk);

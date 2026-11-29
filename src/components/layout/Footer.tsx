@@ -11,7 +11,8 @@ import { site } from "@/lib/site";
 export function Footer() {
   return (
     <footer id="site-footer" data-doc="9.2" className="on-dark bg-ink text-chalk">
-      <Container className="pt-20 pb-10 md:pt-24">
+      {/* na mobile rezerva pre spodnú lištu Zavolať/Napísať priamo v pätičke (tmavá), nie pod ňou */}
+      <Container className="pt-20 pb-[calc(2.5rem+var(--mobile-bar-h)+env(safe-area-inset-bottom))] md:pt-24 md:pb-10">
         <div className="flex flex-col gap-10 border-b border-chalk/15 pb-12 lg:flex-row lg:items-center lg:justify-between">
           <Link href="/" className="self-start">
             <FullLogo tone="light" sizes="220px" className="w-[180px] md:w-[220px]" />
@@ -77,7 +78,7 @@ export function Footer() {
 
         {/* md:pb-12 – na desktope riadok nad plávajúcou ikonou asistentky (na mobile sa pri pätičke skrýva) */}
         <div className="flex flex-col gap-2 border-t border-chalk/15 pt-8 text-[13px] text-chalk/60 md:flex-row md:items-baseline md:justify-between md:gap-6 md:pb-12">
-          <p>{footer.copyright(new Date().getFullYear())}</p>
+          <p>{typo(footer.copyright(new Date().getFullYear()))}</p>
           <p>
             Web vytvoril{" "}
             <a

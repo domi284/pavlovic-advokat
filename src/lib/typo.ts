@@ -10,6 +10,13 @@ const NUMBER_WORD = /(\d)\s+(?=\p{L})/gu;
 /** Pomlčka „–“ nesmie začínať riadok: medzera pred ňou je nedeliteľná. */
 const DASH = / (?=[–—] )/g;
 
+/** „s. r. o.“ sa nikdy nedelí: nedeliteľné medzery vnútri aj pred „s.“ (napr. „Pavlovič s. r. o.“). */
+const SRO = /\s+s\.\s*r\.\s*o\./gu;
+
 export function typo(text: string): string {
-  return text.replace(SINGLE_LETTER, "$1 ").replace(NUMBER_WORD, "$1 ").replace(DASH, " ");
+  return text
+    .replace(SRO, " s. r. o.")
+    .replace(SINGLE_LETTER, "$1 ")
+    .replace(NUMBER_WORD, "$1 ")
+    .replace(DASH, " ");
 }
