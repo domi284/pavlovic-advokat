@@ -11,8 +11,8 @@ export const images = {
     natural: true,
   },
   fotoPortret: {
-    file: "foto/02-pavlovic-portret.jpg",
-    alt: "Portrét JUDr. Ladislava Pavloviča, LL.M.",
+    file: "pavlovic-portret.jpg",
+    alt: "JUDr. Ladislav Pavlovič – advokát",
     label: "portrét",
     position: "center 30%",
     natural: true,

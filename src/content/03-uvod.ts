@@ -20,9 +20,9 @@ const numbers = [
 
 export const home = {
   meta: {
-    title: "Advokát Bratislava a okolie | JUDr. Ladislav Pavlovič, LL.M.",
+    title: "JUDr. Ladislav Pavlovič – Advokátska kancelária Bratislava",
     description:
-      "Advokátska kancelária v Bratislave a okolí: dopravné nehody, zmluvy, rodinné, obchodné a ďalšie oblasti práva. Dohodnite si konzultáciu.",
+      "Advokátska kancelária JUDr. Ladislava Pavloviča v Bratislave. Občianske, obchodné, rodinné a správne právo, dopravné nehody. Pôsobíme na celom západnom Slovensku.",
     path: "/",
   } satisfies Meta,
 
