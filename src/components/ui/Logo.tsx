@@ -2,20 +2,20 @@ import Image from "next/image";
 import { logo } from "@/content/common";
 import { cn } from "@/lib/cn";
 import logoFullLight from "../../../public/images/brand/logo-full-light.png";
-import logoFullNavy from "../../../public/images/brand/logo-full-navy.png";
+import logoFullBlue from "../../../public/images/brand/logo-full-blue.png";
 import monogramLight from "../../../public/images/brand/monogram-ak-light.png";
-import monogramNavy from "../../../public/images/brand/monogram-ak-navy.png";
+import monogramBlue from "../../../public/images/brand/monogram-ak-blue.png";
 
 export const BRAND_NAME = "Advokátska kancelária JUDr. Ladislav Pavlovič";
 
-type Tone = "navy" | "light";
+type Tone = "blue" | "light";
 
 /**
  * Monogram kancelárie „AK“ (obrázok, priehľadné pozadie). Veľkosť určuje `className` (výška, šírka auto).
  * `alt=""`, ak je vedľa text s menom; inak názov kancelárie.
  */
 export function Monogram({
-  tone = "navy",
+  tone = "blue",
   className,
   decorative = false,
   priority = false,
@@ -29,7 +29,7 @@ export function Monogram({
 }) {
   return (
     <Image
-      src={tone === "light" ? monogramLight : monogramNavy}
+      src={tone === "light" ? monogramLight : monogramBlue}
       alt={decorative ? "" : BRAND_NAME}
       sizes={sizes}
       priority={priority}
@@ -38,9 +38,9 @@ export function Monogram({
   );
 }
 
-/** Celé logo „Advokátska kancelária JUDr. Ladislav Pavlovič“ (navy na svetlom, light na tmavom). */
+/** Celé logo „Advokátska kancelária JUDr. Ladislav Pavlovič“ (modré na svetlom, light na tmavom). */
 export function FullLogo({
-  tone = "navy",
+  tone = "blue",
   className,
   decorative = false,
   sizes = "240px",
@@ -52,7 +52,7 @@ export function FullLogo({
 }) {
   return (
     <Image
-      src={tone === "light" ? logoFullLight : logoFullNavy}
+      src={tone === "light" ? logoFullLight : logoFullBlue}
       alt={decorative ? "" : BRAND_NAME}
       sizes={sizes}
       className={cn("h-auto object-contain", className)}
