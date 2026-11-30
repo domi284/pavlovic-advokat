@@ -1,21 +1,22 @@
 import Image from "next/image";
 import { logo } from "@/content/common";
 import { cn } from "@/lib/cn";
-import logoFullLight from "../../../public/images/brand/logo-full-light.png";
-import logoFullBlue from "../../../public/images/brand/logo-full-blue.png";
-import monogramLight from "../../../public/images/brand/monogram-ak-light.png";
-import monogramBlue from "../../../public/images/brand/monogram-ak-blue.png";
+/* Originálne súbory loga od klienta (v4), bez úprav. Statický import → width/height podľa súboru. */
+import monogramBlack from "../../../public/images/brand/ak-black.png";
+import monogramLight from "../../../public/images/brand/ak-light.png";
+import logoStackedBlack from "../../../public/images/brand/logo-stacked-black.png";
+import logoStackedLight from "../../../public/images/brand/logo-stacked-light.png";
 
 export const BRAND_NAME = "Advokátska kancelária JUDr. Ladislav Pavlovič";
 
-type Tone = "blue" | "light";
+type Tone = "black" | "light";
 
 /**
  * Monogram kancelárie „AK“ (obrázok, priehľadné pozadie). Veľkosť určuje `className` (výška, šírka auto).
  * `alt=""`, ak je vedľa text s menom; inak názov kancelárie.
  */
 export function Monogram({
-  tone = "blue",
+  tone = "black",
   className,
   decorative = false,
   priority = false,
@@ -29,7 +30,7 @@ export function Monogram({
 }) {
   return (
     <Image
-      src={tone === "light" ? monogramLight : monogramBlue}
+      src={tone === "light" ? monogramLight : monogramBlack}
       alt={decorative ? "" : BRAND_NAME}
       sizes={sizes}
       priority={priority}
@@ -38,9 +39,9 @@ export function Monogram({
   );
 }
 
-/** Celé logo „Advokátska kancelária JUDr. Ladislav Pavlovič“ (modré na svetlom, light na tmavom). */
+/** Celé logo „Advokátska kancelária JUDr. Ladislav Pavlovič“ (čierne na svetlom, light na tmavom). */
 export function FullLogo({
-  tone = "blue",
+  tone = "black",
   className,
   decorative = false,
   sizes = "240px",
@@ -52,7 +53,7 @@ export function FullLogo({
 }) {
   return (
     <Image
-      src={tone === "light" ? logoFullLight : logoFullBlue}
+      src={tone === "light" ? logoStackedLight : logoStackedBlack}
       alt={decorative ? "" : BRAND_NAME}
       sizes={sizes}
       className={cn("h-auto object-contain", className)}
