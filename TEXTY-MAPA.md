@@ -29,7 +29,7 @@ Skutočné fotky od klienta sú v `public/images/foto/` (01 – 09), sloty v `sr
 | 4.8 · Duševné vlastníctvo | `/sluzby/dusevne-vlastnictvo` | `04-sluzby/4-8-dusevne-vlastnictvo.ts` | Hotové; hero a karta: stock fotky Unsplash |
 | 4.9 · Patentové právo | `/sluzby/patentove-pravo` | `04-sluzby/4-9-patentove-pravo.ts` | Hotové; hero a karta: stock fotky Unsplash |
 | 4.10 · Kybernetické právo | `/sluzby/kyberneticke-pravo` | `04-sluzby/4-10-kyberneticke-pravo.ts` | Hotové; hero a karta: stock fotky Unsplash |
-| 4.11 · Trestné právo | `/sluzby/trestne-pravo` | `04-sluzby/4-11-trestne-pravo.ts` | Hotové; iba pre stálych klientov, ŠTS Pezinok + pracovisko Banská Bystrica; hero a karta: stock fotky Unsplash |
+| 4.11 · Trestné právo | `/sluzby/trestne-pravo` | `04-sluzby/4-11-trestne-pravo.ts` | Hotové; iba pre stálych klientov; hero a karta: stock fotky Unsplash |
 | **4.12 · Pracovné právo (nové)** | `/sluzby/pracovne-pravo` | `04-sluzby/4-12-pracovne-pravo.ts` | Hotové; bloky 1 – 8, karta, menu, formulár (`?oblast=pracovne-pravo`), FAQ, pätička, asistentka; hero a karta: stock fotky Unsplash |
 | 5.1 · Hero a príbeh | `/o-mne` | `05-o-mne.ts` | Hotové; hero fotka 05 (4:5); pod textom fotky 06 a 07 pod sebou (3:2, stĺpec max. 760 px) |
 | 5.2 · Karta faktov | `/o-mne` | `05-o-mne.ts` | Hotové |

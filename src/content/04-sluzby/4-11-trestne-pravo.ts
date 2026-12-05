@@ -35,7 +35,6 @@ export const s4_11_trestnePravo = {
       { title: "Zastupovanie poškodeného.", text: "Uplatnenie nároku na náhradu škody v trestnom konaní a ochrana Vašich práv ako poškodeného." },
       { title: "Pomoc rodine obvineného.", text: "Orientácia v situácii a zvolenie obhajcu v mene blízkej osoby." },
       { title: "Trestné oznámenia.", text: "Posúdenie veci a podanie trestného oznámenia." },
-      { title: "Konania pred Špecializovaným trestným súdom.", text: "Obhajoba a zastupovanie v konaniach pred Špecializovaným trestným súdom v Pezinku aj na jeho pracovisku v Banskej Bystrici." },
     ],
   },
   discretion: {
