@@ -53,6 +53,7 @@ export const s9_2_ochranaOsobnychUdajov = {
             "Ak vznikne zastúpenie: plnenie zmluvy o poskytovaní právnych služieb a plnenie zákonných povinností advokáta, najmä podľa zákona č. 586/2003 Z. z. o advokácii.",
           ],
         },
+        { type: "p", text: "Vyplnením kontaktného formulára udeľujete súhlas so spracúvaním osobných údajov." },
       ],
     },
     {
@@ -141,7 +142,7 @@ export const s9_2_ochranaOsobnychUdajov = {
     {
       id: "ucinnost",
       title: "Účinnosť",
-      blocks: [{ type: "p", text: "Tieto informácie sú účinné od [DOPLNIŤ: dátum účinnosti]." }],
+      blocks: [{ type: "p", text: "Účinnosť od 6.\u00A012.\u00A02026" }],
     },
   ],
 } satisfies LegalDocument;

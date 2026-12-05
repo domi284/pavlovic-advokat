@@ -1,6 +1,7 @@
 export const logo = {
   name: "JUDr. Ladislav Pavlovič, LL.M.",
-  role: "advokát",
+  /** druhý riadok pri monograme; nezlomiteľné medzery */
+  role: "s.\u00A0r.\u00A0o.",
 };
 
 /**

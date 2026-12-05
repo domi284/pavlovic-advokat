@@ -4,10 +4,10 @@ import type { ImageSlot } from "./types";
 export const images = {
   /* Skutočné fotky od klienta (/public/images/foto), bez „editorial“ filtra */
   fotoHero: {
-    file: "foto/01-hero-pavlovic.jpg",
+    file: "foto/01-hero-pavlovic-v2.jpg",
     alt: "JUDr. Ladislav Pavlovič, LL.M. pri práci vo svojej kancelárii",
     label: "pri stole s perom",
-    position: "center 35%",
+    position: "40% 45%",
     natural: true,
   },
   fotoPortret: {

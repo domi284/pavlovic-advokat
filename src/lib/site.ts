@@ -33,7 +33,7 @@ export const site = {
   showReviewMarks: false,
 
   /** Štítok „Návrh – čaká na schválenie“ na stránkach /cookies a /ochrana-osobnych-udajov. Po schválení textov nastavte false. */
-  showLegalDraftBadge: true,
+  showLegalDraftBadge: false,
 
   name: "JUDr. Ladislav Pavlovič, LL.M.",
   /** 2. pád */

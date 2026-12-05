@@ -94,7 +94,7 @@ export const s9_2_cookies = {
     {
       id: "ucinnost",
       title: "Účinnosť",
-      blocks: [{ type: "p", text: "Tieto zásady sú účinné od [DOPLNIŤ: dátum účinnosti]." }],
+      blocks: [{ type: "p", text: "Účinnosť od 6.\u00A012.\u00A02026" }],
     },
   ],
 } satisfies LegalDocument;

@@ -72,7 +72,7 @@ export function Logo({ className }: { className?: string }) {
         <span className="whitespace-nowrap font-serif text-[15px] font-semibold leading-[1.1] min-[400px]:text-[17px] sm:text-[18px]">
           {logo.name}
         </span>
-        <span className="mt-1 font-sans text-[10.5px] font-semibold uppercase leading-none tracking-[0.32em] text-stone max-[379px]:hidden">
+        <span className="mt-1 font-sans text-[10.5px] font-semibold leading-none tracking-[0.32em] text-stone max-[379px]:hidden">
           {logo.role}
         </span>
       </span>

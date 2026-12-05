@@ -23,7 +23,7 @@ export const s5_1_oMne = {
     { label: "Slovenská advokátska komora", value: "zápis č. 448" },
     { label: "Oblasti zamerania", value: "10 oblastí práva · [Služby](/sluzby)" },
     { label: "Jazyky v rámci kancelárie", value: "slovenský, ruský, anglický, nemecký" },
-    { label: "Pôsobnosť", value: "Bratislava a západné Slovensko, Špecializovaný trestný súd (Pezinok, pracovisko Banská Bystrica)" },
+    { label: "Pôsobnosť", value: "Bratislava a západné Slovensko a podľa vecnej a miestnej príslušnosti súdov v prejednávaných veciach aj v rámci celého Slovenska." },
     { label: "Kancelária", value: "Ivanská cesta 32B, 821 04 Bratislava, Ružinov" },
   ],
   timelineTitle: "Profesijná dráha",
