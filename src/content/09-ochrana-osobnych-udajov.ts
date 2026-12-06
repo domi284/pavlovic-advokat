@@ -31,7 +31,7 @@ export const s9_2_ochranaOsobnychUdajov = {
             "Kontaktný formulár: meno a priezvisko, telefónne číslo, e-mail (nepovinný), oblasť práva, ktorú vyberiete, a text správy, ak ho napíšete.",
             "E-mail a telefón: údaje, ktoré nám sami uvediete, keď nám napíšete alebo zavoláte.",
             "Technické údaje pri odoslaní formulára: IP adresa a technické údaje o prehliadači, ktoré slúžia na ochranu pred spamom a zneužitím (Cloudflare Turnstile a obmedzenie počtu odoslaní).",
-            "Návšteva webu: anonymná štatistika návštevnosti bez cookies (Vercel Web Analytics) a bežné technické záznamy servera.",
+            "Návšteva webu: bežné technické záznamy servera.",
           ],
         },
         {
@@ -48,7 +48,7 @@ export const s9_2_ochranaOsobnychUdajov = {
           type: "list",
           items: [
             "Vybavenie Vášho dopytu a dohodnutie konzultácie: kroky pred uzavretím zmluvy na Vašu žiadosť (čl. 6 ods. 1 písm. b) GDPR).",
-            "Ochrana webu a formulára pred spamom a zneužitím, bezpečnosť a anonymná štatistika návštevnosti: oprávnený záujem prevádzkovateľa (čl. 6 ods. 1 písm. f) GDPR).",
+            "Ochrana webu a formulára pred spamom a zneužitím a bezpečnosť: oprávnený záujem prevádzkovateľa (čl. 6 ods. 1 písm. f) GDPR).",
             "Zobrazenie mapy Google Maps: Váš súhlas (čl. 6 ods. 1 písm. a) GDPR), ktorý môžete kedykoľvek odvolať v [nastaveniach cookies](/cookies#nastavenia).",
             "Ak vznikne zastúpenie: plnenie zmluvy o poskytovaní právnych služieb a plnenie zákonných povinností advokáta, najmä podľa zákona č. 586/2003 Z. z. o advokácii.",
           ],
@@ -83,8 +83,7 @@ export const s9_2_ochranaOsobnychUdajov = {
           type: "table",
           head: ["Sprostredkovateľ", "Účel", "Krajina"],
           rows: [
-            ["Vercel Inc.", "hosting webu, anonymná štatistika návštevnosti", "USA"],
-            ["Resend", "doručenie e-mailov z kontaktného formulára", "USA"],
+            ["Poskytovateľ webhostingu [DOPLNIŤ: názov]", "hosting webu a odosielanie e-mailov z kontaktného formulára", "[DOPLNIŤ: krajina]"],
             ["Cloudflare, Inc.", "ochrana formulára pred spamom (Turnstile)", "USA"],
             ["Google Ireland Limited, Google LLC", "mapa na stránke Kontakt, iba s Vaším súhlasom", "Írsko, USA"],
           ],

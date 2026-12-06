@@ -1,6 +1,6 @@
 /**
  * Cloudflare Turnstile. V developmente sa používajú oficiálne testovacie kľúče
- * (overenie vždy prejde), v produkcii kľúče z env (Vercel / .env.local).
+ * (overenie vždy prejde), v produkcii site key z .env.local (vloží sa pri builde), secret key je v config.php na hostingu.
  * Kľúče sem nikdy nepíšte natvrdo, okrem verejných testovacích kľúčov Cloudflare.
  */
 

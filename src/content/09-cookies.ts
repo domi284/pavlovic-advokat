@@ -50,13 +50,6 @@ export const s9_2_cookies = {
               "podľa Google, spravidla 6 až 13 mesiacov",
               "Externý obsah – mapy (iba s Vaším súhlasom)",
             ],
-            [
-              "Vercel Web Analytics",
-              "Vercel Inc.",
-              "anonymná štatistika návštevnosti",
-              "nič neukladá vo Vašom zariadení, bez cookies",
-              "Bez cookies, súhlas netreba",
-            ],
           ],
         },
         {
