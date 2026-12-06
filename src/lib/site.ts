@@ -4,11 +4,8 @@
  * Hodnota `null` = údaj ešte chýba a na webe sa zobrazí ako čip <Placeholder>.
  */
 
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ??
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : "http://localhost:3000");
+/** Produkčná adresa webu (metadataBase, canonical, Open Graph, sitemap, robots, JSON-LD). Bez lomky na konci. */
+const siteUrl = "https://www.lpavlovic.eu";
 
 /** Rok začiatku pôsobenia v advokácii. */
 export const PRACTICE_SINCE = 1990;

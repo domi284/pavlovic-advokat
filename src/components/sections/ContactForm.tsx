@@ -84,7 +84,8 @@ export function ContactForm() {
     };
 
     try {
-      const res = await fetch("/api/kontakt", {
+      // PHP endpoint public/api/kontakt/index.php; lomka na konci, inak Apache presmeruje a POST sa stratí
+      const res = await fetch("/api/kontakt/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(body),

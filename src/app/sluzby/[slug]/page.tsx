@@ -14,6 +14,7 @@ import { plainText } from "@/components/ui/Rich";
 import { serviceDetails, serviceDetailBySlug } from "@/content/04-sluzby";
 import { serviceSeoBySlug } from "@/content/10-seo";
 import { pageMetadata } from "@/lib/seo";
+import { site } from "@/lib/site";
 
 export function generateStaticParams() {
   return serviceDetails.map((service) => ({ slug: service.slug }));
@@ -47,9 +48,9 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Úvod", item: "/" },
-      { "@type": "ListItem", position: 2, name: "Služby", item: "/sluzby" },
-      { "@type": "ListItem", position: 3, name: service.name, item: `/sluzby/${service.slug}` },
+      { "@type": "ListItem", position: 1, name: "Úvod", item: `${site.url}/` },
+      { "@type": "ListItem", position: 2, name: "Služby", item: `${site.url}/sluzby/` },
+      { "@type": "ListItem", position: 3, name: service.name, item: `${site.url}/sluzby/${service.slug}/` },
     ],
   };
 

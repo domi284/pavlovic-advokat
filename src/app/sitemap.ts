@@ -2,6 +2,9 @@ import type { MetadataRoute } from "next";
 import { servicesOrder } from "@/content/02-mapa-webu";
 import { site } from "@/lib/site";
 
+/** Statický export: súbor sa vygeneruje pri builde. */
+export const dynamic = "force-static";
+
 const routes = [
   { path: "/", priority: 1 },
   { path: "/sluzby", priority: 0.9 },
@@ -18,7 +21,8 @@ const routes = [
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
   return routes.map(({ path, priority }) => ({
-    url: `${site.url}${path === "/" ? "" : path}`,
+    // trailingSlash: true → kanonické URL končia lomkou (Apache by inak presmeroval /kontakt → /kontakt/)
+    url: `${site.url}${path === "/" ? "/" : `${path}/`}`,
     lastModified,
     changeFrequency: "monthly",
     priority,

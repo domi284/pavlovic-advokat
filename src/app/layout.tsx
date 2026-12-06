@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import { Analytics } from "@vercel/analytics/next";
 import { AssistantWidget } from "@/components/layout/AssistantWidget";
 import { CookieBar } from "@/components/layout/CookieBar";
 import { Footer } from "@/components/layout/Footer";
@@ -55,8 +54,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <AssistantWidget />
         </SmoothScroll>
         <Grain />
-        {/* Vercel Web Analytics: bez cookies, súhlas netreba */}
-        <Analytics />
       </body>
     </html>
   );

@@ -4,7 +4,8 @@ import { kontakt } from "@/content/kontakt";
 
 /**
  * Jedna zod schéma pre formulár #konzultacia: používa ju klient (react-hook-form)
- * aj server (POST /api/kontakt), aby validácia bola na oboch stranách rovnaká.
+ * na klientovi (react-hook-form). Server (PHP: public/api/kontakt/index.php) kontroluje rovnaké pravidlá –
+ * pri zmene limitov alebo textov upravte aj PHP.
  */
 
 const m = kontakt.form.messages;

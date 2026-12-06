@@ -1,0 +1,84 @@
+# Statický web (Next.js output: "export") – Apache
+# Súbor sa pri `npm run build` skopíruje do out/.htaccess.
+
+Options -Indexes
+DirectoryIndex index.html index.php
+# trailingSlash: true → stránky sú priečinky s index.html (/kontakt/ → /kontakt/index.html);
+# /kontakt bez lomky Apache presmeruje na /kontakt/ (mod_dir).
+DirectorySlash On
+
+ErrorDocument 404 /404.html
+
+# ---------------------------------------------------------------------------
+# Presmerovania (301)
+# ---------------------------------------------------------------------------
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # http → https a lpavlovic.eu → www.lpavlovic.eu (jedným krokom)
+  # Za proxy/CDN, ktoré ukončuje TLS, sa zohľadní aj X-Forwarded-Proto.
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://www.lpavlovic.eu%{REQUEST_URI} [R=301,L,NE]
+
+  RewriteCond %{HTTP_HOST} ^lpavlovic\.eu$ [NC]
+  RewriteRule ^ https://www.lpavlovic.eu%{REQUEST_URI} [R=301,L,NE]
+
+  # Staré adresy (predtým v next.config redirects)
+  # stránka Náš tím bola zrušená na želanie klienta
+  RewriteRule ^nas-tim/?$ /o-mne/ [R=301,L]
+  RewriteRule ^dopravne-nehody/?$ /sluzby/dopravne-nehody/ [R=301,L]
+  RewriteRule ^trestne-pravo/?$ /sluzby/trestne-pravo/ [R=301,L]
+  RewriteRule ^obchodne-pravo/?$ /sluzby/obchodne-pravo/ [R=301,L]
+</IfModule>
+
+# ---------------------------------------------------------------------------
+# Bezpečnostné hlavičky (predtým v next.config headers)
+# ---------------------------------------------------------------------------
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://challenges.cloudflare.com https://www.google.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'"
+</IfModule>
+
+# ---------------------------------------------------------------------------
+# Typy súborov a kompresia
+# ---------------------------------------------------------------------------
+<IfModule mod_mime.c>
+  AddType image/avif .avif
+  AddType image/webp .webp
+  AddType font/woff2 .woff2
+  AddType application/manifest+json .webmanifest
+  AddType text/plain .txt
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/xml application/javascript application/json image/svg+xml image/x-icon
+</IfModule>
+
+# ---------------------------------------------------------------------------
+# Cache
+# ---------------------------------------------------------------------------
+<IfModule mod_headers.c>
+  # HTML, sitemap a robots: vždy overiť, aby sa nové verzie ukázali hneď po nahratí
+  <FilesMatch "\.(html|xml|txt)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+
+  # Súbory z buildu majú hash v názve (/_next/static/…): 1 rok, nemenné.
+  # (V .htaccess nefunguje <Location>, preto podmienka cez premennú NEXT_STATIC nastavenú nižšie.)
+  Header set Cache-Control "public, max-age=31536000, immutable" env=NEXT_STATIC
+
+  # Obrázky, ikony a písma bez hashu v názve (/images/…, favicon): 30 dní.
+  # <FilesMatch> sa uplatní až po pravidle vyššie, preto hashované obrázky z /_next/static/ výslovne vynecháva.
+  <FilesMatch "\.(jpe?g|png|gif|webp|avif|svg|ico|woff2?)$">
+    Header set Cache-Control "public, max-age=2592000" env=!NEXT_STATIC
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteRule ^_next/static/ - [E=NEXT_STATIC:1]
+</IfModule>

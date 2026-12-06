@@ -4,61 +4,61 @@ import type { ImageSlot } from "./types";
 export const images = {
   /* Skutočné fotky od klienta (/public/images/foto), bez „editorial“ filtra */
   fotoHero: {
-    file: "foto/01-hero-pavlovic-v2.jpg",
+    file: "foto/01-hero-pavlovic-v2.webp",
     alt: "JUDr. Ladislav Pavlovič, LL.M. pri práci vo svojej kancelárii",
     label: "pri stole s perom",
     position: "40% 45%",
     natural: true,
   },
   fotoPortret: {
-    file: "pavlovic-portret.jpg",
+    file: "pavlovic-portret.webp",
     alt: "JUDr. Ladislav Pavlovič – advokát",
     label: "portrét",
     position: "center 30%",
     natural: true,
   },
   fotoAkoPracujem: {
-    file: "foto/03-ako-pracujem.jpg",
+    file: "foto/03-ako-pracujem.webp",
     alt: "JUDr. Ladislav Pavlovič, LL.M. pri štúdiu spisu v kancelárii",
     label: "štúdium spisu pri regáli",
     position: "55% 12%",
     natural: true,
   },
   fotoSluzbyHero: {
-    file: "foto/04-sluzby-hero.jpg",
+    file: "foto/04-sluzby-hero.webp",
     alt: "JUDr. Ladislav Pavlovič, LL.M. počas konzultácie s klientom",
     label: "konzultácia s klientom",
     position: "center 45%",
     natural: true,
   },
   fotoOMneHero: {
-    file: "foto/05-o-mne-hero.jpg",
+    file: "foto/05-o-mne-hero.webp",
     alt: "JUDr. Ladislav Pavlovič, LL.M. za pracovným stolom",
     label: "za pracovným stolom",
     position: "center 40%",
     natural: true,
   },
   fotoKancelaria1: {
-    file: "foto/06-kancelaria-1.jpg",
+    file: "foto/06-kancelaria-1.webp",
     alt: "Priestory advokátskej kancelárie – recepcia a zasadačka",
     label: "recepcia a zasadačka",
     natural: true,
   },
   fotoKancelaria2: {
-    file: "foto/07-kancelaria-2.jpg",
+    file: "foto/07-kancelaria-2.webp",
     alt: "Priestory advokátskej kancelárie – pracovisko",
     label: "pracovisko",
     natural: true,
   },
   fotoPrecoMy: {
-    file: "foto/08-preco-my.jpg",
+    file: "foto/08-preco-my.webp",
     alt: "Zbierka zákonov v knižnici kancelárie",
     label: "Zbierka zákonov",
     position: "center 45%",
     natural: true,
   },
   fotoKontaktBudova: {
-    file: "foto/09-kontakt-budova.jpg",
+    file: "foto/09-kontakt-budova.webp",
     alt: "Budova na Ivanskej ceste 32B, šípka označuje vchod do kancelárie",
     label: "budova so šípkou ku vchodu",
     position: "63% center",
@@ -104,7 +104,7 @@ export const images = {
    */
   obchodnePravo: {
     // Unsplash: photo-1603796846097-bee99e4a601f
-    file: "sluzby/obchodne-pravo.jpg",
+    file: "sluzby/obchodne-pravo.webp",
     alt: "Podpisovanie zmluvy",
     label: "podpis zmluvy",
     position: "55% center",
@@ -112,7 +112,7 @@ export const images = {
   },
   obcianskePravo: {
     // Unsplash: photo-1643804926339-e94f0a655185
-    file: "sluzby/obcianske-pravo.jpg",
+    file: "sluzby/obcianske-pravo.webp",
     alt: "Kľúče na stole",
     label: "kľúče na stole",
     position: "45% center",
@@ -120,7 +120,7 @@ export const images = {
   },
   dopravneNehody: {
     // Unsplash: photo-1597328290883-50c5787b7c7e
-    file: "sluzby/dopravne-nehody.jpg",
+    file: "sluzby/dopravne-nehody.webp",
     alt: "Poškodené auto po dopravnej nehode",
     label: "svetlomet poškodeného auta",
     position: "35% center",
@@ -128,7 +128,7 @@ export const images = {
   },
   rodinnePravo: {
     // Unsplash: photo-1758227365187-016878604d94
-    file: "sluzby/rodinne-pravo.jpg",
+    file: "sluzby/rodinne-pravo.webp",
     alt: "Drevené figúrky rodiny s domčekom",
     label: "figúrky rodiny a domček",
     position: "center",
@@ -136,7 +136,7 @@ export const images = {
   },
   trestnePravo: {
     // Unsplash: photo-1768839722927-df0ef3188f6d
-    file: "sluzby/trestne-pravo.jpg",
+    file: "sluzby/trestne-pravo.webp",
     alt: "Socha spravodlivosti s váhami",
     label: "socha s váhami",
     position: "42% center",
@@ -144,7 +144,7 @@ export const images = {
   },
   spravnePravo: {
     // Unsplash: photo-1619418602850-35ad20aa1700
-    file: "sluzby/spravne-pravo.jpg",
+    file: "sluzby/spravne-pravo.webp",
     alt: "Pečiatka na úradnom dokumente",
     label: "pečiatka na dokumente",
     position: "62% center",
@@ -152,7 +152,7 @@ export const images = {
   },
   dusevneVlastnictvo: {
     // Unsplash: photo-1572044162444-ad60f128bdea
-    file: "sluzby/dusevne-vlastnictvo.jpg",
+    file: "sluzby/dusevne-vlastnictvo.webp",
     alt: "Dizajnér pri práci so vzorkovníkom farieb",
     label: "dizajnér a vzorkovník",
     position: "center",
@@ -160,7 +160,7 @@ export const images = {
   },
   patentovePravo: {
     // Unsplash: photo-1769147339214-076740872485
-    file: "sluzby/patentove-pravo.jpg",
+    file: "sluzby/patentove-pravo.webp",
     alt: "Strojové súčiastky na technickom výkrese",
     label: "súčiastky na výkrese",
     position: "center",
@@ -168,7 +168,7 @@ export const images = {
   },
   kybernetickePravo: {
     // Unsplash: photo-1774898989484-0b9becf69efb
-    file: "sluzby/kyberneticke-pravo.jpg",
+    file: "sluzby/kyberneticke-pravo.webp",
     alt: "Zámok na klávesnici počítača",
     label: "zámok na klávesnici",
     position: "68% center",
@@ -176,7 +176,7 @@ export const images = {
   },
   pracovnePravo: {
     // Unsplash: photo-1758520144437-f068ecaf0d83
-    file: "sluzby/pracovne-pravo.jpg",
+    file: "sluzby/pracovne-pravo.webp",
     alt: "Pracovný pohovor v kancelárii",
     label: "pracovný pohovor",
     position: "66% 25%",
