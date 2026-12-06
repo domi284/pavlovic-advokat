@@ -83,7 +83,7 @@ export const s9_2_ochranaOsobnychUdajov = {
           type: "table",
           head: ["Sprostredkovateľ", "Účel", "Krajina"],
           rows: [
-            ["Poskytovateľ webhostingu [DOPLNIŤ: názov]", "hosting webu a odosielanie e-mailov z kontaktného formulára", "[DOPLNIŤ: krajina]"],
+            ["Webglobe, a.s., Stará Prievozská 1349/2, 821 09 Bratislava, IČO 52\u00A0486\u00A0567", "hosting webu a odosielanie e-mailov z kontaktného formulára", "Slovensko (EÚ)"],
             ["Cloudflare, Inc.", "ochrana formulára pred spamom (Turnstile)", "USA"],
             ["Google Ireland Limited, Google LLC", "mapa na stránke Kontakt, iba s Vaším súhlasom", "Írsko, USA"],
           ],
